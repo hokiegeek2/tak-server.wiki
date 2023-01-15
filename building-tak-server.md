@@ -21,3 +21,6 @@ On Ubuntu 22.04 x86 the docker build _appears_ to be working:
 However, the docker image does not appear on my machine:
 
 ![image](https://user-images.githubusercontent.com/10785153/212549254-0d27ea4c-74f8-4872-a34c-bb4bdbe6607a.png)
+
+# Running tak-server
+
